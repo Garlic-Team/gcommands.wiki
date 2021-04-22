@@ -1,4 +1,4 @@
-How make slash command with embed?
+How make slash command with embed?<br>
 <img src="https://xhyrom.github.io/cloud/embedusige.png">
 
 ```js
