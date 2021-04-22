@@ -1,0 +1,34 @@
+How make slash command with embed?
+<img src="https://xhyrom.github.io/cloud/embedusige.png">
+
+```js
+const Discord = require("discord.js")
+
+module.exports = {
+	name: "embed",
+	description: "Embed pOg",
+	run: async(client, slash, message) => {
+            var embed = new Discord.MessageEmbed()
+                .setTitle("test")
+
+	    if(message) {
+	        return message.channel.send(embed)
+	    }
+
+	    client.api.interactions(slash.id, slash.token).callback.post({
+	        data: {
+	            type: 4,
+	            data: await createAPIMessage(slash, embed)
+	        }
+	     })
+
+             async function createAPIMessage(interaction, content) {
+                 const apiMessage = await Discord.APIMessage.create(client.channels.resolve(interaction.channel_id), content)
+                     .resolveData()
+                     .resolveFiles();
+      
+                 return { ...apiMessage.data, files: apiMessage.files };
+              }
+	}
+};
+```
