@@ -2,7 +2,7 @@
 <img src="https://xhyrom.github.io/cloud/buttons.png">
 <br>
 
-⚠️ If you using buttons remove errorMessage in constructor.
+⚠️ If you are using buttons, remove errorMessage in the constructor.
 
 ### All styles:
  - url
