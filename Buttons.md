@@ -13,10 +13,10 @@
 ⚠️ If the button style is not "url", you must provide custom id
 <br>
 ### All options:
- label: string # Heh
- style: type (string) # green
- url: url (string) # https://hyrousek.tk
- id: string # heh_button
+ - label: string # Heh
+ - style: type (string) # green
+ - url: url (string) # https://hyrousek.tk
+ - id: string # heh_button
 
 <br>
 For normal (message):
