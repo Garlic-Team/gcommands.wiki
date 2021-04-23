@@ -1,4 +1,4 @@
-### Make inlineReply with GCommands
+### How make inlineReply
 <img src="http://xhyrom.github.io/cloud/reply.png">
 
 ```js
