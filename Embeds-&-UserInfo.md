@@ -33,7 +33,7 @@ module.exports = {
 };
 ```
 
-Get userinfo
+### Get userinfo
 ```js
 const Discord = require("discord.js")
 
