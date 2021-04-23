@@ -68,3 +68,12 @@ client.api.interactions(slash.id, slash.token).callback.post({
     }
 })
 ```
+
+### Handle buttons
+```js
+client.on("clickButton", (button) => {
+  if(button.id == "heh_button") {
+    button.message.channel.send("heh")
+  }
+})
+```
