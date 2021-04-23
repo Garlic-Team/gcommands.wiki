@@ -1,6 +1,6 @@
 ### Recommended:
  - use allowedMentions | allowedMentions: { parse: ['users','roles'], repliedUser: true }
-   *(in message.buttons, slash msg send)*
+   <br>*(in message.buttons, slash msg send)*
 
 ### Constructor:
 ```js
