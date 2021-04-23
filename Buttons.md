@@ -76,4 +76,18 @@ client.on("clickButton", (button) => {
     button.message.channel.send("heh")
   }
 })
+
+// With "antispam" clicking
+const usedHehButton = new Discord.Collection();
+
+client.on("clickButton", (button) => {
+  if(!usedHehButton.get(button.message.id)) {
+    if(button.id == "heh_button") {
+      usedHehButton.set(button.message.id, true)
+      button.message.channel.send("heh")
+
+      setTimeout(() => usedHehButton.delete(button.message.id), 60000);
+    }
+  }
+})
 ```
