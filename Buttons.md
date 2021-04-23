@@ -2,7 +2,7 @@
 <img src="https://xhyrom.github.io/cloud/buttons.png">
 <br>
 
-All styles:
+### All styles:
  - url
  - blupurple
  - grey
@@ -12,7 +12,7 @@ All styles:
 ⚠️ If the button style is "url", you must provide url
 ⚠️ If the button style is not "url", you must provide custom id
 
-Options:
+### All options:
  label: string # Heh
  style: type (string) # green
  url: url (string) # https://hyrousek.tk
