@@ -18,7 +18,6 @@
  - url: url (string) | https://hyrousek.tk
  - id: string | heh_button
 
-<br>
 For normal (message):
 ```js
       message.buttons("Garlic-Team is best", {
