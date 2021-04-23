@@ -20,20 +20,20 @@
 
 For normal (message):
 ```js
-      message.buttons("Garlic-Team is best", {
-        buttons: [
-          {
+message.buttons("Garlic-Team is best", {
+    buttons: [
+        {
             style: 'url',
             label: 'Github!',
             url: 'https://github.com/Garlic-Team'
-          },
-          {
+        },
+        {
             style: 'blupurple',
             label: 'Heh',
             id: 'heh_button'
-          }
-        ]
-      })
+        }
+    ]
+})
 ```
 
 For slash:
