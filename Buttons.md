@@ -8,10 +8,10 @@
  - grey
  - green
  - red
-
-⚠️ If the button style is "url", you must provide url
+<br>
+⚠️ If the button style is "url", you must provide url<br>
 ⚠️ If the button style is not "url", you must provide custom id
-
+<br>
 ### All options:
  label: string # Heh
  style: type (string) # green
