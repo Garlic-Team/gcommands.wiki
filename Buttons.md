@@ -1,6 +1,24 @@
 ### How create buttons?<br>
 <img src="https://xhyrom.github.io/cloud/buttons.png">
+<br>
 
+All styles:
+ - url
+ - blupurple
+ - grey
+ - green
+ - red
+
+⚠️ If the button style is "url", you must provide url
+⚠️ If the button style is not "url", you must provide custom id
+
+Options:
+ label: string # Heh
+ style: type (string) # green
+ url: url (string) # https://hyrousek.tk
+ id: string # heh_button
+
+<br>
 For normal (message):
 ```js
       message.buttons("Garlic-Team is best", {
