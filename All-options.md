@@ -1,3 +1,7 @@
+### Recommended:
+ - use allowedMentions | allowedMentions: { parse: ['users','roles'], repliedUser: true }
+   *(in message.buttons, slash msg send)*
+
 ### Constructor:
 ```js
     new GCommands(client, {
