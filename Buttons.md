@@ -2,6 +2,8 @@
 <img src="https://xhyrom.github.io/cloud/buttons.png">
 <br>
 
+⚠️ If you using buttons remove errorMessage in constructor.
+
 ### All styles:
  - url
  - blupurple
