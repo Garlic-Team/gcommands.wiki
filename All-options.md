@@ -1,8 +1,7 @@
-Constructor:
+### Constructor:
 ```js
     new GCommands(client, {
         cmdDir: "commands",
-        ignoreBots: true,
         errorMessage: "Error :(",
         slash: {
            slash: 'both', //true = slash only, false = only normal, both = slash and normal
@@ -15,7 +14,7 @@ Constructor:
     })
 ```
 
-Command:
+### Command:
 ```js
 module.exports = {
 	name: "NAME",
