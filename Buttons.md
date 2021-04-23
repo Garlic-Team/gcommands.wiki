@@ -8,7 +8,7 @@
  - grey
  - green
  - red
-<br>
+
 ⚠️ If the button style is "url", you must provide url<br>
 ⚠️ If the button style is not "url", you must provide custom id
 
