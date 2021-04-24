@@ -1,3 +1,5 @@
+**THIS IS DEPRECATED!! PLEASE CHECK** https://docs.garlic-team.tk/<br>
+
 ### How create buttons?<br>
 <img src="https://xhyrom.github.io/cloud/buttons.png">
 <br>
