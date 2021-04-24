@@ -1,3 +1,5 @@
+**THIS IS DEPRECATED!! PLEASE CHECK** https://docs.garlic-team.tk/<br>
+
 ### Recommended:
  - use allowedMentions | allowedMentions: { parse: ['users','roles'], repliedUser: true }
    <br>*(in message.buttons, slash msg send)*
