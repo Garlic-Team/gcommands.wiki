@@ -1,3 +1,5 @@
+**THIS IS DEPRECATED!! PLEASE CHECK** https://docs.garlic-team.tk/<br>
+
 ### How to use/create an embed with a slash command?<br>
 <img src="https://xhyrom.github.io/cloud/embedusige.png">
 
